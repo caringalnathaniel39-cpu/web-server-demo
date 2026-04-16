@@ -2,24 +2,98 @@
 <html>
 <head>
   <title>File & Web Server Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 50px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      color: gray;
+      margin-top: 0;
+    }
+
+    .section {
+      margin-top: 30px;
+    }
+
+    img {
+      margin-top: 15px;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 15px;
+      margin: 10px;
+      border-radius: 20px;
+      background: #f0f0f0;
+      font-size: 14px;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 14px;
+      color: gray;
+    }
+  </style>
 </head>
 <body>
-  <h1>Name: Nathaniel Caringal</h1>
-  <h2>Section: BSIT3-F1</h2>
 
-  <h3>Web Server (Vercel)</h3>
-  <p>This website is hosted on Vercel.</p>
+  <div class="container">
+    <h1>Nathaniel Caringal</h1>
+    <h2>BSIT3-F1</h2>
 
-  <h3>File Server (Cloudinary)</h3>
-  <p>Image below is hosted on Cloudinary:</p>
+    <div class="section">
+      <h3>🌐 Web Server</h3>
+      <p>This website is hosted on a web server.</p>
+      <div class="badge">Vercel Hosting</div>
+    </div>
 
-  <img src="https://res.cloudinary.com/dfjxrevox/image/upload/v1776350017/5df8af88-4626-4e9c-84bb-05ae3832f045_ts1jhy.jpg" width="300"/>
-  <img src="https://res.cloudinary.com/dfjxrevox/image/upload/v1776350017/5b84406f-a6ff-43f8-a882-ff06116a1b3c_gmvhwy.jpg" width="300"/>
-  <img src="https://res.cloudinary.com/dfjxrevox/image/upload/v1776350017/67d13417-9bf9-4aaa-8384-3b04cc9779ba_vairsi.jpg" width="300"/>
+    <div class="section">
+      <h3>☁️ File Server</h3>
+      <p>This image is hosted on a file server (Cloudinary).</p>
 
-  <p>
-    ✔ Website = from web server<br>
-    ✔ Image = from file server
-  </p>
+      <img src="https://res.cloudinary.com/dfjxrevox/image/upload/v1776350017/5df8af88-4626-4e9c-84bb-05ae3832f045_ts1jhy.jpg" width="300"/>
+      <img src="https://res.cloudinary.com/dfjxrevox/image/upload/v1776350017/5b84406f-a6ff-43f8-a882-ff06116a1b3c_gmvhwy.jpg" width="300"/>
+      <img src="https://res.cloudinary.com/dfjxrevox/image/upload/v1776350017/67d13417-9bf9-4aaa-8384-3b04cc9779ba_vairsi.jpg" width="300"/>
+
+    </div>
+
+    <div class="section">
+      <h3>🔗 Relationship</h3>
+      <p>
+        The web server delivers the website,<br>
+        while the file server provides media content.
+      </p>
+
+      <div class="badge">Web Server → Website</div>
+      <div class="badge">File Server → Image</div>
+    </div>
+
+    <div class="footer">
+      Simple demonstration of Web Server & File Server integration
+    </div>
+  </div>
+
 </body>
 </html>
